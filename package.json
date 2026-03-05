@@ -1,0 +1,25 @@
+{
+  "name": "openclaw-cursor-gui",
+  "version": "2.0.0",
+  "description": "Cursor Scheduler with GUI Mode Support",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "cursor",
+    "scheduler",
+    "gui",
+    "automation",
+    "openclaw"
+  ],
+  "author": "OpenClaw",
+  "license": "MIT",
+  "dependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
