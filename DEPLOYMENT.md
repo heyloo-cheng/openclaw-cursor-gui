@@ -41,8 +41,8 @@
 ```bash
 cd /Users/boton/.openclaw/workspace/openclaw-cursor-gui
 
-# 添加远程仓库（替换 YOUR_USERNAME）
-git remote add origin https://github.com/YOUR_USERNAME/openclaw-cursor-gui.git
+# 添加远程仓库（替换 heyloo-cheng）
+git remote add origin https://github.com/heyloo-cheng/openclaw-cursor-gui.git
 
 # 推送代码
 git branch -M main
@@ -115,8 +115,8 @@ curl -X POST http://localhost:2099/tasks \
 在推送后，更新 README.md 中的占位符：
 
 ```bash
-# 替换 YOUR_USERNAME 为你的 GitHub 用户名
-sed -i '' 's/YOUR_USERNAME/你的用户名/g' README.md
+# 替换 heyloo-cheng 为你的 GitHub 用户名
+sed -i '' 's/heyloo-cheng/你的用户名/g' README.md
 git add README.md
 git commit -m "docs: Update GitHub username"
 git push
@@ -154,7 +154,7 @@ git push
 
 Perfect for complex multi-file tasks!
 
-GitHub: https://github.com/YOUR_USERNAME/openclaw-cursor-gui
+GitHub: https://github.com/heyloo-cheng/openclaw-cursor-gui
 
 #Cursor #Automation #TypeScript
 ```

@@ -26,7 +26,7 @@ OpenClaw Cursor Scheduler v2.0 introduces **GUI Mode** - a breakthrough solution
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/openclaw-cursor-gui.git
+git clone https://github.com/heyloo-cheng/openclaw-cursor-gui.git
 cd openclaw-cursor-gui
 
 # Install dependencies
@@ -179,7 +179,7 @@ MIT
 
 ## 📧 Contact
 
-- GitHub Issues: [Report bugs](https://github.com/YOUR_USERNAME/openclaw-cursor-gui/issues)
+- GitHub Issues: [Report bugs](https://github.com/heyloo-cheng/openclaw-cursor-gui/issues)
 - Documentation: [Full docs](docs/)
 
 ---
